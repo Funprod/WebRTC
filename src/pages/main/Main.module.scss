@@ -1,0 +1,27 @@
+.main {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.roomsList {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.roomItem {
+  display: flex;
+  gap: 10px;
+}
+
+.roomButton {
+  padding: 4px 8px;
+  font-size: 16px;
+  background-color: transparent;
+  color: #fff;
+  border: 1px solid #fff;
+  border-radius: 4px;
+  cursor: pointer;
+}
